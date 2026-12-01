@@ -1,0 +1,31 @@
+/* src/styles/tokens.css */
+:root {
+  --bg-page: #f7f2e7;
+  --bg-card: #ffffff;
+  --bg-soft: #f1ead9;
+  --bg-tint: #eef6f0;
+  --ink: #22372b;
+  --ink-soft: #5a6e5f;
+  --green-deep: #1f5232;
+  --green: #3e8e55;
+  --green-bright: #22a05c;
+  --gia: #f0472d;
+  --gia-soft: #ef6b5d;
+  --gia-tint: #fff1ee;
+  --amber: #d98218;
+  --amber-tint: #fff6e6;
+  --border: rgba(34, 55, 43, 0.1);
+  --radius: 20px;
+  --radius-sm: 14px;
+  --shadow: 0 6px 24px rgba(31, 82, 50, 0.08);
+  --shadow-sm: 0 2px 10px rgba(31, 82, 50, 0.06);
+  --font-display: "Baloo 2", system-ui, sans-serif;
+  --font-body: "Plus Jakarta Sans", system-ui, sans-serif;
+}
+
+/* Optional modern theme override */
+[data-theme="modern"] {
+  --bg-page: #f4f7f5;
+  --radius: 14px;
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+}

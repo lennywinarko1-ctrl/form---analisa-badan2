@@ -1,0 +1,21 @@
+/* src/styles/tokens.css */
+:root {
+  --bg-page: #f7f2e7;
+  --bg-card: #ffffff;
+  --ink: #22372b;
+  --ink-soft: #5a6e5f;
+  --green-deep: #1f5232;
+  --green: #3e8e55;
+  --gia: #f0472d;
+  --radius: 20px;
+  --shadow: 0 6px 24px rgba(31, 82, 50, 0.08);
+  --font-display: "Baloo 2", system-ui, sans-serif;
+  --font-body: "Plus Jakarta Sans", system-ui, sans-serif;
+}
+
+/* Example: add a second theme later just by overriding variables */
+[data-theme="modern"] {
+  --bg-page: #f4f7f5;
+  --radius: 14px;
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+}

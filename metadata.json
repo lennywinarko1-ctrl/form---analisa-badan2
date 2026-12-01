@@ -1,0 +1,6 @@
+{
+  "name": "Cek Skor BahaGIA — Healthy Go",
+  "description": "Kuis evaluasi gaya hidup sehat, IMT & lingkar pinggang Kemenkes RI, kebutuhan kalori BMR/TDEE, dan rekomendasi program nutrisi Healthy Go.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
